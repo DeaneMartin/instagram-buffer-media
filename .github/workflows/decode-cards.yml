@@ -1,0 +1,33 @@
+name: Decode Instagram cards
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  decode:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Decode base64 cards to JPEGs
+        run: |
+          set -euo pipefail
+          for f in cards/*.jpg.b64; do
+            out="$(basename "$f" .b64)"
+            base64 -d "$f" > "$out"
+            file "$out"
+          done
+      - name: Commit decoded JPEGs
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add *.jpg
+          if git diff --cached --quiet; then
+            echo "No JPEG changes"
+            exit 0
+          fi
+          git commit -m "Add decoded Instagram card JPEGs for Buffer"
+          git push
