@@ -14,4 +14,10 @@ These files are cropped, graded, and overlaid with text from the sources below.
 | `qt-2026-11-11-christmas-show.jpg` | Image: AI-generated | n/a |
 | `qt-2026-11-19-doc-parking-v2.jpg` | Photo: edwin.11 / CC BY 2.0 via Wikimedia Commons. Source: [Blue Pools (4674323289)](https://commons.wikimedia.org/wiki/File:Blue_Pools_(4674323289).jpg). Changes: cropped to 4:5, light contrast and colour lift, darkened with a gradient, text added. | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) |
 
+## Real Farm Talk cards (December 2026)
+
+| File | Credit | Licence |
+| --- | --- | --- |
+| `rft-keep-the-place-book.jpg` | Official cover of Keep the Place by Deane Crabb, from [realfarmtalk.com/keep-the-place/](https://realfarmtalk.com/keep-the-place/). Changes: the official cover was placed uncropped on the Real Farm Talk 1080 x 1350 field, with a thin gold frame, the brand wordmark, the tagline and a footer. Not a third-party stock photo, and not AI-generated. | Official book cover from the author's book page |
+
 CC BY-SA cards are adaptations and are shared under the same licence, with credit and licence link kept.
