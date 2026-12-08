@@ -1,5 +1,29 @@
 [
   {
+    "date": "2026-12-10",
+    "slot": "inspiration",
+    "publish_at": "2026-12-09T23:30:00Z",
+    "image_url": "https://raw.githubusercontent.com/DeaneMartin/instagram-buffer-media/main/site-content/qt/2026-12-10-inspiration-stay-awhile.jpg",
+    "quote": "Stay awhile / the mountains aren't going anywhere",
+    "alt": "A café chalkboard on a lakeside path in Queenstown on a sunny summer day, with Lake Wakatipu and snow-capped mountains behind. The chalk lettering reads: Stay awhile, the mountains aren't going anywhere. AI-generated image.",
+    "caption_short": "Stay awhile, the mountains aren't going anywhere. How many nights would you stay?",
+    "ai_generated": true,
+    "instagram_url": "https://www.instagram.com/queenstowntourism/",
+    "featured": false
+  },
+  {
+    "date": "2026-12-09",
+    "slot": "inspiration",
+    "publish_at": "2026-12-08T23:30:00Z",
+    "image_url": "https://raw.githubusercontent.com/DeaneMartin/instagram-buffer-media/main/site-content/qt/2026-12-09-inspiration-chase-the-light.jpg",
+    "quote": "Chase the light / not the clock",
+    "alt": "A carved wooden sign at the start of a wooden jetty on Lake Wakatipu at sunrise, with golden light on the Remarkables behind. The sign reads: Chase the light, not the clock. AI-generated image.",
+    "caption_short": "Chase the light, not the clock. Tag who you'd watch a Queenstown sunrise with.",
+    "ai_generated": true,
+    "instagram_url": "https://www.instagram.com/queenstowntourism/",
+    "featured": false
+  },
+  {
     "date": "2026-12-08",
     "slot": "humour",
     "publish_at": "2026-12-08T04:30:00Z",
