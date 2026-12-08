@@ -31,11 +31,22 @@ A JSON array, **newest first**, capped at **60 entries**. Each entry:
 | `ai_generated` | Always `true` for these quote images |
 | `instagram_url` | The account page: `https://www.instagram.com/realfarmtalk/` or `https://www.instagram.com/queenstowntourism/` |
 | `featured` | `true` for the humour post of the day |
+| `credit` | Optional. One text line for a real photo, e.g. `Photo: Name / CC BY-SA 4.0` |
+| `credit_url` | Optional. Link for the credit (licence page or source page) |
 
 Feed URLs:
 
 - RFT: https://raw.githubusercontent.com/DeaneMartin/instagram-buffer-media/main/site-content/rft/feed.json
 - QT: https://raw.githubusercontent.com/DeaneMartin/instagram-buffer-media/main/site-content/qt/feed.json
+
+## Photo entries (future)
+
+Some entries may use a real licensed photo instead of an AI quote image. For those:
+
+- Set `ai_generated` to `false`.
+- Include `credit` (one text line, e.g. `Photo: Name / CC BY-SA 4.0`). Add `credit_url` if there is a licence or source link.
+- **Photo entries must set `ai_generated: false` and include `credit`, or the QT box hides them.**
+- The website shows the `credit` line under the image (linked to `credit_url` if present). The credit is only in the feed and on the website, never drawn on the image.
 
 ## How a website should use it
 
