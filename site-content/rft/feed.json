@@ -10,29 +10,5 @@
     "ai_generated": true,
     "instagram_url": "https://www.instagram.com/realfarmtalk/",
     "featured": true
-  },
-  {
-    "date": "2026-12-08",
-    "slot": "humour",
-    "publish_at": "2026-12-08T18:30:00Z",
-    "image_url": "https://raw.githubusercontent.com/DeaneMartin/instagram-buffer-media/main/site-content/rft/2026-12-08-humour-it-ll-buff-out.jpg",
-    "quote": "It'll buff out / said every farmer, ever",
-    "alt": "The dented, muddy mudguard of an old blue-grey tractor in a farmyard at winter dusk, with a stone barn behind. Brush-painted lettering on the dent reads: It'll buff out, said every farmer, ever. AI-generated image.",
-    "caption_short": "It'll buff out. Said every farmer, ever. Tag the one who says it most.",
-    "ai_generated": true,
-    "instagram_url": "https://www.instagram.com/realfarmtalk/",
-    "featured": true
-  },
-  {
-    "date": "2026-12-08",
-    "slot": "inspiration",
-    "publish_at": "2026-12-08T12:30:00Z",
-    "image_url": "https://raw.githubusercontent.com/DeaneMartin/instagram-buffer-media/main/site-content/rft/2026-12-08-inspiration-no-farmers-no-food.jpg",
-    "quote": "No farmers / No food / no future",
-    "alt": "Hand-painted lettering on the side of a livestock trailer on a muddy country lane: No farmers, No food, no future. A farmer leans on the trailer and a black and white collie sits in the foreground. AI-generated image.",
-    "caption_short": "No farmers, no food, no future. Tag a farmer who keeps us fed.",
-    "ai_generated": true,
-    "instagram_url": "https://www.instagram.com/realfarmtalk/",
-    "featured": false
   }
 ]
