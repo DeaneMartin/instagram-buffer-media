@@ -1,5 +1,29 @@
 [
   {
+    "date": "2026-12-10",
+    "slot": "humour",
+    "publish_at": "2026-12-10T18:30:00Z",
+    "image_url": "https://raw.githubusercontent.com/DeaneMartin/instagram-buffer-media/main/site-content/rft/2026-12-10-humour-hold-my-tea.jpg",
+    "quote": "Hold my tea / the sheep are out",
+    "alt": "A weathered wooden field gate on a country lane at golden hour, a mug of tea on the gatepost and sheep loose on the lane. A carved wooden sign on the gate reads: Hold my tea, the sheep are out. AI-generated image.",
+    "caption_short": "Hold my tea, the sheep are out. Tag the neighbour who's rung you with this one.",
+    "ai_generated": true,
+    "instagram_url": "https://www.instagram.com/realfarmtalk/",
+    "featured": true
+  },
+  {
+    "date": "2026-12-10",
+    "slot": "inspiration",
+    "publish_at": "2026-12-10T12:30:00Z",
+    "image_url": "https://raw.githubusercontent.com/DeaneMartin/instagram-buffer-media/main/site-content/rft/2026-12-10-inspiration-dawn-belongs.jpg",
+    "quote": "Dawn belongs / to the farmer",
+    "alt": "A weathered wooden stone-barn door on a frosty cobbled farmyard at winter dawn, misty fields and a rising sun behind. Brush-painted lettering on the door reads: Dawn belongs to the farmer. AI-generated image.",
+    "caption_short": "Dawn belongs to the farmer. Tag an early riser.",
+    "ai_generated": true,
+    "instagram_url": "https://www.instagram.com/realfarmtalk/",
+    "featured": false
+  },
+  {
     "date": "2026-12-09",
     "slot": "humour",
     "publish_at": "2026-12-09T18:30:00Z",
