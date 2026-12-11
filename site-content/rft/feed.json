@@ -1,5 +1,29 @@
 [
   {
+    "date": "2026-12-14",
+    "slot": "humour",
+    "publish_at": "2026-12-14T18:30:00Z",
+    "image_url": "https://raw.githubusercontent.com/DeaneMartin/instagram-buffer-media/main/site-content/rft/2026-12-14-humour-fresh-straw-instant-zoomies.jpg",
+    "quote": "Fresh straw / instant zoomies",
+    "alt": "Dairy calves in a barn of fresh golden straw, two black and white calves looking at the camera. Lettering reads: Fresh straw, instant zoomies. AI-generated image.",
+    "caption_short": "Dairy farming humour: fresh straw, instant zoomies.",
+    "ai_generated": true,
+    "instagram_url": "https://www.instagram.com/realfarmtalk/",
+    "featured": true
+  },
+  {
+    "date": "2026-12-14",
+    "slot": "inspiration",
+    "publish_at": "2026-12-14T12:30:00Z",
+    "image_url": "https://raw.githubusercontent.com/DeaneMartin/instagram-buffer-media/main/site-content/rft/2026-12-14-inspiration-strong-roots.jpg",
+    "quote": "Strong roots, / weather any storm",
+    "alt": "An old oak tree beside a weathered wooden field gate at golden hour, green pasture behind. A hand-painted wooden sign on the gate reads: Strong roots, weather any storm. AI-generated image.",
+    "caption_short": "Family farm inspiration: strong roots weather any storm.",
+    "ai_generated": true,
+    "instagram_url": "https://www.instagram.com/realfarmtalk/",
+    "featured": false
+  },
+  {
     "date": "2026-12-10",
     "slot": "humour",
     "publish_at": "2026-12-10T18:30:00Z",

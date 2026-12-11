@@ -1,5 +1,29 @@
 [
   {
+    "date": "2026-12-14",
+    "slot": "humour",
+    "publish_at": "2026-12-14T04:30:00Z",
+    "image_url": "https://raw.githubusercontent.com/DeaneMartin/instagram-buffer-media/main/site-content/qt/2026-12-14-humour-flat-white-first.jpg",
+    "quote": "Flat white first / mountains second",
+    "alt": "A flat white with latte art on the sill of a lakeside café window at dusk, the lake and mountains outside. A neon sign in the window reads: Flat white first, mountains second. AI-generated image.",
+    "caption_short": "Queenstown café humour: flat white first, mountains second.",
+    "ai_generated": true,
+    "instagram_url": "https://www.instagram.com/queenstowntourism/",
+    "featured": true
+  },
+  {
+    "date": "2026-12-14",
+    "slot": "inspiration",
+    "publish_at": "2026-12-13T23:30:00Z",
+    "image_url": "https://raw.githubusercontent.com/DeaneMartin/instagram-buffer-media/main/site-content/qt/2026-12-14-inspiration-the-lake-is-calling.jpg",
+    "quote": "The lake is calling",
+    "alt": "A weathered timber boatshed door beside a small wooden jetty on Lake Wakatipu on a clear summer morning, the Remarkables behind. Brush-painted lettering on the door reads: The lake is calling. AI-generated image.",
+    "caption_short": "Lake Wakatipu is calling.",
+    "ai_generated": true,
+    "instagram_url": "https://www.instagram.com/queenstowntourism/",
+    "featured": false
+  },
+  {
     "date": "2026-12-10",
     "slot": "humour",
     "publish_at": "2026-12-10T04:30:00Z",
