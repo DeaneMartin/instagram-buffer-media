@@ -1,5 +1,29 @@
 [
   {
+    "date": "2026-12-15",
+    "slot": "humour",
+    "publish_at": "2026-12-15T18:30:00Z",
+    "image_url": "https://raw.githubusercontent.com/DeaneMartin/instagram-buffer-media/main/site-content/rft/2026-12-15-humour-tea-fixes-everything.jpg",
+    "quote": "Tea fixes everything / except the tractor",
+    "alt": "An A-frame chalkboard outside a stone farm shop on a frosty morning, a mug of tea on a hay bale and an old red tractor behind. Chalk lettering reads: Tea fixes everything, except the tractor. AI-generated image.",
+    "caption_short": "Tea fixes everything. Except the tractor.",
+    "ai_generated": true,
+    "instagram_url": "https://www.instagram.com/realfarmtalk/",
+    "featured": true
+  },
+  {
+    "date": "2026-12-15",
+    "slot": "fact",
+    "publish_at": "2026-12-15T12:30:00Z",
+    "image_url": "https://raw.githubusercontent.com/DeaneMartin/instagram-buffer-media/main/site-content/rft/2026-12-15-fact-cows-chew-the-cud.jpg",
+    "quote": "Cows spend seven to eight hours a day chewing the cud.",
+    "alt": "A black and white dairy cow lies in golden straw in a barn. Lettering reads: Farm fact. Cows spend seven to eight hours a day chewing the cud. AI-generated image.",
+    "caption_short": "Dairy farming fact: cows spend about seven to eight hours a day chewing the cud.",
+    "ai_generated": true,
+    "instagram_url": "https://www.instagram.com/realfarmtalk/",
+    "featured": false
+  },
+  {
     "date": "2026-12-14",
     "slot": "humour",
     "publish_at": "2026-12-14T18:30:00Z",

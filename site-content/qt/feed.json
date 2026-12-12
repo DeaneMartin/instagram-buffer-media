@@ -1,5 +1,17 @@
 [
   {
+    "date": "2026-12-15",
+    "slot": "humour",
+    "publish_at": "2026-12-15T04:30:00Z",
+    "image_url": "https://raw.githubusercontent.com/DeaneMartin/instagram-buffer-media/main/site-content/qt/2026-12-15-humour-worth-the-climb.jpg",
+    "quote": "Worth the climb / no climbing required",
+    "alt": "A red gondola cabin glides up a steep green hillside above Lake Wakatipu, with the Remarkables behind on a sunny day. Lettering reads: Worth the climb, no climbing required. AI-generated image.",
+    "caption_short": "Queenstown gondola humour: worth the climb, no climbing required.",
+    "ai_generated": true,
+    "instagram_url": "https://www.instagram.com/queenstowntourism/",
+    "featured": true
+  },
+  {
     "date": "2026-12-14",
     "slot": "humour",
     "publish_at": "2026-12-14T04:30:00Z",
