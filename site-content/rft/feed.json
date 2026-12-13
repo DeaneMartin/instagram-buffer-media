@@ -1,5 +1,29 @@
 [
   {
+    "date": "2026-12-16",
+    "slot": "humour",
+    "publish_at": "2026-12-16T18:30:00Z",
+    "image_url": "https://raw.githubusercontent.com/DeaneMartin/instagram-buffer-media/main/site-content/rft/2026-12-16-humour-feed-time.jpg",
+    "quote": "Feed time / they all heard that",
+    "alt": "A flock of brown hens hurries across a farmyard towards the camera, a barn behind in low sun. Text: Feed time, they all heard that. AI-generated image.",
+    "caption_short": "UK farm humour: feed time, and they all heard that.",
+    "ai_generated": true,
+    "instagram_url": "https://www.instagram.com/realfarmtalk/",
+    "featured": true
+  },
+  {
+    "date": "2026-12-16",
+    "slot": "inspiration",
+    "publish_at": "2026-12-16T12:30:00Z",
+    "image_url": "https://raw.githubusercontent.com/DeaneMartin/instagram-buffer-media/main/site-content/rft/2026-12-16-inspiration-built-by-early-mornings.jpg",
+    "quote": "Built by early mornings",
+    "alt": "A stone boot room porch at a frosty dawn with a row of muddy wellies, a waxed jacket on a peg and a steaming flask on the sill, pink sunrise over frosted fields through the open door. Chalk lettering on a small blackboard reads: Built by early mornings. AI-generated image.",
+    "caption_short": "Family farm inspiration: built by early mornings.",
+    "ai_generated": true,
+    "instagram_url": "https://www.instagram.com/realfarmtalk/",
+    "featured": false
+  },
+  {
     "date": "2026-12-15",
     "slot": "humour",
     "publish_at": "2026-12-15T18:30:00Z",
