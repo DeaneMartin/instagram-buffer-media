@@ -1,5 +1,29 @@
 [
   {
+    "date": "2026-12-16",
+    "slot": "humour",
+    "publish_at": "2026-12-16T04:30:00Z",
+    "image_url": "https://raw.githubusercontent.com/DeaneMartin/instagram-buffer-media/main/site-content/qt/2026-12-16-humour-commute-options.jpg",
+    "quote": "Commute options / we chose flying",
+    "alt": "A colourful paraglider canopy drifts high above deep blue Lake Wakatipu, mountains around the lake on a clear summer day. Lettering reads: Commute options, we chose flying. AI-generated image.",
+    "caption_short": "Paragliding in Queenstown: commute options, we chose flying.",
+    "ai_generated": true,
+    "instagram_url": "https://www.instagram.com/queenstowntourism/",
+    "featured": true
+  },
+  {
+    "date": "2026-12-16",
+    "slot": "inspiration",
+    "publish_at": "2026-12-15T23:30:00Z",
+    "image_url": "https://raw.githubusercontent.com/DeaneMartin/instagram-buffer-media/main/site-content/qt/2026-12-16-inspiration-road-trip-mode.jpg",
+    "quote": "Road trip mode / windows down, jacket on",
+    "alt": "A white campervan drives a winding lakeside road above blue water, green hills and mountains beyond in summer. Lettering reads: Road trip mode, windows down, jacket on. AI-generated image.",
+    "caption_short": "Queenstown road trip: windows down, jacket on.",
+    "ai_generated": true,
+    "instagram_url": "https://www.instagram.com/queenstowntourism/",
+    "featured": false
+  },
+  {
     "date": "2026-12-15",
     "slot": "humour",
     "publish_at": "2026-12-15T04:30:00Z",
@@ -10,6 +34,18 @@
     "ai_generated": true,
     "instagram_url": "https://www.instagram.com/queenstowntourism/",
     "featured": true
+  },
+  {
+    "date": "2026-12-15",
+    "slot": "fact",
+    "publish_at": "2026-12-14T23:30:00Z",
+    "image_url": "https://raw.githubusercontent.com/DeaneMartin/instagram-buffer-media/main/site-content/qt/2026-12-15-fact-lake-seiche.jpg",
+    "quote": "Lake Wakatipu rises and falls about 10 cm every 25 minutes or so.",
+    "alt": "A calm alpine lake with a pebbled shoreline and snow-covered mountains across the water at sunrise. Lettering reads: Did you know? Lake Wakatipu rises and falls about 10 cm every 25 minutes or so. AI-generated image.",
+    "caption_short": "Queenstown fact: Lake Wakatipu has its own 'heartbeat', a seiche.",
+    "ai_generated": true,
+    "instagram_url": "https://www.instagram.com/queenstowntourism/",
+    "featured": false
   },
   {
     "date": "2026-12-14",
