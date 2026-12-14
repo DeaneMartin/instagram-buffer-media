@@ -1,5 +1,29 @@
 [
   {
+    "date": "2026-12-17",
+    "slot": "humour",
+    "publish_at": "2026-12-17T04:30:00Z",
+    "image_url": "https://raw.githubusercontent.com/DeaneMartin/instagram-buffer-media/main/site-content/qt/2026-12-17-humour-downhill-all-the-way.jpg",
+    "quote": "Downhill all the way / we hope",
+    "alt": "A mountain biker seen from behind rides a dusty trail through golden tussock high above Lake Wakatipu, mountains beyond on a summer evening. Lettering reads: Downhill all the way, we hope. AI-generated image.",
+    "caption_short": "Mountain biking in Queenstown: downhill all the way (we hope).",
+    "ai_generated": true,
+    "instagram_url": "https://www.instagram.com/queenstowntourism/",
+    "featured": true
+  },
+  {
+    "date": "2026-12-17",
+    "slot": "inspiration",
+    "publish_at": "2026-12-16T23:30:00Z",
+    "image_url": "https://raw.githubusercontent.com/DeaneMartin/instagram-buffer-media/main/site-content/qt/2026-12-17-inspiration-moke-lake.jpg",
+    "quote": "A quiet lake just outside Queenstown / Locals' secret",
+    "alt": "A kayaker glides across a glassy lake reflecting snow-capped mountains under a clear blue sky near Queenstown. Lettering reads: A quiet lake just outside Queenstown, locals' secret. AI-generated image.",
+    "caption_short": "Moke Lake: the quiet lake just outside Queenstown.",
+    "ai_generated": true,
+    "instagram_url": "https://www.instagram.com/queenstowntourism/",
+    "featured": false
+  },
+  {
     "date": "2026-12-16",
     "slot": "humour",
     "publish_at": "2026-12-16T04:30:00Z",
