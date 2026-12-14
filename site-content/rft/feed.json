@@ -1,5 +1,17 @@
 [
   {
+    "date": "2026-12-17",
+    "slot": "fact",
+    "publish_at": "2026-12-17T12:30:00Z",
+    "image_url": "https://raw.githubusercontent.com/DeaneMartin/instagram-buffer-media/main/site-content/rft/2026-12-17-fact-guernsey-golden-milk.jpg",
+    "quote": "Guernsey cows pass beta-carotene into their milk, giving it a golden colour.",
+    "alt": "A fawn and white Guernsey cow stands in lush green pasture in warm evening light. Lettering reads: Farm fact. Guernsey cows pass beta-carotene into their milk, giving it a golden colour. AI-generated image.",
+    "caption_short": "Dairy farming fact: Guernsey milk gets its golden colour from beta-carotene.",
+    "ai_generated": true,
+    "instagram_url": "https://www.instagram.com/realfarmtalk/",
+    "featured": false
+  },
+  {
     "date": "2026-12-16",
     "slot": "humour",
     "publish_at": "2026-12-16T18:30:00Z",
