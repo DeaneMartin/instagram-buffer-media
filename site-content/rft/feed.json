@@ -1,5 +1,29 @@
 [
  {
+  "date": "2026-12-19",
+  "slot": "fact",
+  "publish_at": "2026-12-19T12:30:00Z",
+  "image_url": "https://raw.githubusercontent.com/DeaneMartin/instagram-buffer-media/main/site-content/rft/2026-12-19-fact-cows-best-friends.jpg",
+  "quote": "Cows have best friends. With a favourite beside them, they stay calmer.",
+  "alt": "Two black and white dairy cows stand close together in a frosty pasture at low golden sun. Lettering reads: Farm fact. Cows have best friends. With a favourite beside them, they stay calmer. AI-generated image.",
+  "caption_short": "Dairy farming fact: cows have best friends, and stay calmer with them.",
+  "ai_generated": true,
+  "instagram_url": "https://www.instagram.com/realfarmtalk/",
+  "featured": false
+ },
+ {
+  "date": "2026-12-19",
+  "slot": "humour",
+  "publish_at": "2026-12-19T07:30:00Z",
+  "image_url": "https://raw.githubusercontent.com/DeaneMartin/instagram-buffer-media/main/site-content/rft/2026-12-19-humour-dog-does-the-work.jpg",
+  "quote": "The dog does the work / I take the credit",
+  "alt": "A black and white border collie gathers a flock of sheep across a frosty Devon field at sunrise. Text: The dog does the work, I take the credit. AI-generated image.",
+  "caption_short": "UK sheep farming humour: the dog does the work, I take the credit.",
+  "ai_generated": true,
+  "instagram_url": "https://www.instagram.com/realfarmtalk/",
+  "featured": true
+ },
+ {
   "date": "2026-12-18",
   "slot": "humour",
   "publish_at": "2026-12-18T18:30:00Z",
