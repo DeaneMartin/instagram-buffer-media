@@ -1,5 +1,29 @@
 [
  {
+  "date": "2026-12-19",
+  "slot": "inspiration",
+  "publish_at": "2026-12-18T23:30:00Z",
+  "image_url": "https://raw.githubusercontent.com/DeaneMartin/instagram-buffer-media/main/site-content/qt/2026-12-19-inspiration-ben-lomond-sunrise.jpg",
+  "quote": "The 4am alarm. / Why do we do this?",
+  "alt": "A hiker with a headtorch walks a dark Queenstown street towards a forested hill before dawn. Text: The 4am alarm. Why do we do this? Queenstown summer. AI-generated image.",
+  "caption_short": "Ben Lomond sunrise hike, Queenstown: the 4am alarm, then the light finds the lake.",
+  "ai_generated": true,
+  "instagram_url": "https://www.instagram.com/queenstowntourism/",
+  "featured": false
+ },
+ {
+  "date": "2026-12-19",
+  "slot": "fact",
+  "publish_at": "2026-12-18T19:30:00Z",
+  "image_url": "https://raw.githubusercontent.com/DeaneMartin/instagram-buffer-media/main/site-content/qt/2026-12-19-fact-central-otago-wine.jpg",
+  "quote": "Central Otago, near Queenstown, is the world's most southerly wine region.",
+  "alt": "Rows of pinot noir vines on a steep slope in Gibbston Valley with schist mountains behind. Lettering reads: Did you know? Central Otago, near Queenstown, is the world's most southerly wine region. AI-generated image.",
+  "caption_short": "Central Otago is the world's most southerly wine region.",
+  "ai_generated": true,
+  "instagram_url": "https://www.instagram.com/queenstowntourism/",
+  "featured": false
+ },
+ {
   "date": "2026-12-18",
   "slot": "fact",
   "publish_at": "2026-12-18T04:30:00Z",
